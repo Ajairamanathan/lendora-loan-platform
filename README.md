@@ -8,9 +8,9 @@ LENDORA is a responsive, production-structured 11-stage loan intake and pre-appr
 
 - **GitHub repository:** [Ajairamanathan/lendora-loan-platform](https://github.com/Ajairamanathan/lendora-loan-platform)
 - **Local development:** `http://localhost:3000` (only available on the machine running the app)
-- **Public demo:** Not deployed yet. Deploy this repository using the button below to create a public URL.
+- **Public demo:** Not deployed yet. Deploy this repository to Netlify using the button below to create a public URL.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAjairamanathan%2Flendora-loan-platform)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Ajairamanathan/lendora-loan-platform)
 
 ---
 
@@ -130,11 +130,12 @@ npm run test:e2e
 
 ## Deployment
 
-### Deploy to Vercel
+### Deploy to Netlify (Free plan)
 
-1. Select **Deploy with Vercel** above and sign in to Vercel.
-2. Import `Ajairamanathan/lendora-loan-platform` and deploy the `main` branch.
-3. Configure any required environment variables in the Vercel project settings. For a basic preview, Supabase is optional; without Supabase credentials the app runs in Development Mode. For Supabase-backed authentication, database persistence, and private storage, configure the Supabase variables from `.env.example` and apply `supabase/migrations/001_initial_schema.sql` to your Supabase project.
-4. After deployment completes, Vercel will provide the public deployment URL. Add that URL to the **Public demo** link above.
+1. Select **Deploy to Netlify** above and sign in to Netlify.
+2. Authorize GitHub and import `Ajairamanathan/lendora-loan-platform` from the `main` branch.
+3. Keep the detected Next.js build settings (`npm run build`). Netlify supports the Next.js App Router and API routes using its Next.js adapter.
+4. Supabase is optional for a basic preview; without Supabase credentials the app runs in Development Mode. To enable Supabase Auth, database persistence, and private storage, add the two Supabase public variables from `.env.example` in Netlify's environment settings and apply `supabase/migrations/001_initial_schema.sql` to your Supabase project.
+5. After deployment completes, Netlify will provide a public URL. Add that URL to the **Public demo** entry above.
 
-The local address `http://localhost:3000` is not accessible to other users and is not a public deployment URL.
+Netlify's free plan has usage limits; check [Netlify pricing](https://www.netlify.com/pricing/) for current details. The local address `http://localhost:3000` is not a public deployment URL.
