@@ -5,13 +5,7 @@
 LENDORA is a responsive, production-structured 11-stage loan intake and pre-approval summary platform built with Next.js 14 (App Router), React 18, TypeScript (strict mode), Tailwind CSS, React Hook Form, Zod, Zustand, Supabase (optional), browser-side image compression, Signature Pad, Vitest, and Playwright.
 
 ## Project Links
-
-- **GitHub repository:** [Ajairamanathan/lendora-loan-platform](https://github.com/Ajairamanathan/lendora-loan-platform)
-- **Local development:** `http://localhost:3000` (only available on the machine running the app)
-- **Public demo:** Not deployed yet. Deploy this repository to Netlify using the button below to create a public URL.
-
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Ajairamanathan/lendora-loan-platform)
-
+Netlify link: :  https://lendora-loan-platform-for-builders.netlify.app/
 ---
 
 ## Key Features
